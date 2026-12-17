@@ -1,0 +1,36 @@
+# 25 example shopper messages.
+# Lines beginning "chain:" are a single conversation, one turn per line, in order.
+
+navy shirt in L under 1500
+cheapest formal trousers in 32
+something for a wedding, not too flashy
+cotton kurta size L
+white shirt but not the expensive ones
+is this available in XL
+cheapest trousers
+show me linen shirts
+maroon kurta under 1400
+black dress size M in stock
+trousers waist 34 inseam 32
+formal shirt under 1000 in stock
+500ml doodh chahiye
+sequin dress under 3000
+half sleeve cotton shirt L
+kurta but not embroidered
+how long do I have to return something
+do you exchange sizes
+is delivery free
+when will my order arrive
+can I pay cash on delivery
+do you ship to Nepal
+where is my order
+the delivery person was rude
+hi
+
+chain: navy shirt in L under 1500
+chain: then show white
+chain: under 1200
+
+chain: cheapest trousers
+chain: actually in waist 30
+chain: any in beige

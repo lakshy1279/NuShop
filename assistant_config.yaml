@@ -1,0 +1,13 @@
+# NuShop Shopping Assistant behaviour configuration.
+# Editing this file takes effect on the next run without code changes.
+# Tone, language, and length may vary; SKU selection, prices, stock, and citations never change.
+
+persona: warm_helpful        # warm_helpful | brisk_minimal | stylist_advisor
+language: en                 # en | hi | hinglish
+verbosity: normal            # detailed | normal | terse
+max_results: 3               # maximum variants/products shown per reply
+currency: INR                # display currency label
+show_reasoning: true         # expose parsed constraints / route to the shopper
+in_stock_only_default: true  # hide stock == 0 unless shopper asks otherwise or relaxing
+include_relaxations: true    # suggest single-constraint relaxations on empty exact matches
+max_relaxation_options: 2    # maximum relaxed alternative buckets to show when exact match is empty
